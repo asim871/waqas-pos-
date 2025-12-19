@@ -1,0 +1,7 @@
+{
+  "name": "WAQAS POS SYSTEM",
+  "description": "A professional, offline-friendly restaurant management and POS system optimized for Pakistani outlets, featuring role-based access, multi-language support (Urdu/English), and real-time sales reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
